@@ -326,6 +326,20 @@ section + section { border-top: 1px solid var(--border-dim); }
   box-shadow: 0 10px 34px rgba(0,0,0,.35);
 }
 .hero-btn:hover { background: var(--gold-bright); transform: translateY(-2px); box-shadow: 0 14px 40px rgba(0,0,0,.4); }
+.hero-btn-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.hero-btn--ghost {
+  color: var(--gold-bright);
+  background: transparent;
+  border: 1px solid var(--gold);
+  box-shadow: none;
+}
+.hero-btn--ghost:hover { background: var(--gold-faint); transform: translateY(-2px); box-shadow: none; }
 .hero-scroll {
   position: absolute;
   bottom: 32px;
@@ -1007,6 +1021,8 @@ footer {
   .hero-logo-block img { max-width: 96vw !important; }
   .hero-sub { font-size: 18px; margin-bottom: 32px; letter-spacing: .04em; }
   .hero-btn { padding: 15px 32px; font-size: 10.5px; letter-spacing: .18em; }
+  .hero-btn-row { flex-direction: column; gap: 14px; }
+  .hero-btn { width: min(100%, 320px); text-align: center; }
 
   /* Section titles */
   .sec-title { font-size: 24px; }
@@ -1095,7 +1111,10 @@ footer {
       <img src="kuf_lab_hp_home.png" alt="KUF Lab." style="max-width:min(760px,92vw);width:100%;height:auto;display:block;">
     </div>
     <p class="hero-sub">金融の世界へ、京大から踏み出す第一歩</p>
-    <a href="#entry" class="hero-btn" style="animation:fadeUp .9s .65s both;">第1期エントリーはこちら</a>
+    <div class="hero-btn-row">
+      <a href="#entry" class="hero-btn">第1期(28卒)追加エントリーはこちら</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfCMzjKfjsd0VFrG2qsn_RJdNcM30i_sxbV01YNesvC60LrMA/viewform" target="_blank" rel="noopener" class="hero-btn hero-btn--ghost">第2期(29卒)プレエントリーはこちら</a>
+    </div>
   </div>
   <div class="hero-scroll">
     <span class="hero-scroll-label">Scroll</span>
