@@ -440,6 +440,26 @@ section + section { border-top: 1px solid var(--border-dim); }
   background: linear-gradient(transparent 64%, rgba(200,169,110,.22) 64%);
 }
 
+/* About: ナビから遷移した際に1画面へ収める (PC) */
+@media (min-width: 769px) {
+  #about {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 64px);
+  }
+  #about .wrap { padding: clamp(40px, 6.5vh, 88px) 48px clamp(32px, 5vh, 72px); }
+  #about .sec-label { margin-bottom: clamp(10px, 1.5vh, 18px); }
+  #about .sec-title { font-size: clamp(30px, 5.4vh, 52px); }
+  #about .gold-bar { margin: clamp(12px, 1.8vh, 18px) 0 clamp(22px, 3.6vh, 44px); }
+  #about .about-intro { max-width: 980px; margin-bottom: clamp(22px, 4vh, 52px); }
+  #about .about-intro-lead { font-size: clamp(19px, 3vh, 29px); margin-bottom: clamp(8px, 1.4vh, 16px); }
+  #about .about-intro-body { font-size: clamp(12.5px, 1.85vh, 14.5px); line-height: 1.9; }
+  #about .about-block { padding: clamp(18px, 3vh, 32px) clamp(20px, 2vw, 30px); }
+  #about .about-block-num { font-size: clamp(32px, 5vh, 50px); margin-bottom: clamp(6px, 1.1vh, 12px); }
+  #about .about-block-title { margin-bottom: clamp(6px, 1vh, 10px); }
+  #about .about-block-text { font-size: clamp(11.5px, 1.7vh, 13.5px); line-height: 1.75; }
+}
+
 /* ════════════════════════════════════════
    SERVICE
 ════════════════════════════════════════ */
@@ -1112,8 +1132,7 @@ footer {
     </div>
     <p class="hero-sub">金融の世界へ、京大から踏み出す第一歩</p>
     <div class="hero-btn-row">
-      <a href="#entry" class="hero-btn">第1期(28卒)追加エントリーはこちら</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfCMzjKfjsd0VFrG2qsn_RJdNcM30i_sxbV01YNesvC60LrMA/viewform" target="_blank" rel="noopener" class="hero-btn hero-btn--ghost">第2期(29卒)プレエントリーはこちら</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfCMzjKfjsd0VFrG2qsn_RJdNcM30i_sxbV01YNesvC60LrMA/viewform" target="_blank" rel="noopener" class="hero-btn">第2期(29卒)プレエントリーはこちら</a>
     </div>
   </div>
   <div class="hero-scroll">
@@ -1309,6 +1328,10 @@ footer {
       <div class="track-list">
         <div class="track-item">
           <span class="track-idx">01</span>
+          <span class="track-firm">ゴールドマン・サックス証券</span>
+        </div>
+        <div class="track-item">
+          <span class="track-idx">02</span>
           <span class="track-firm">三菱UFJモルガン・スタンレー証券</span>
         </div>
         <div class="track-item" style="opacity:.55;">
@@ -1418,25 +1441,24 @@ footer {
   <div class="wrap">
     <div class="entry-inner">
       <span class="sec-label reveal">Entry</span>
-      <h2 class="sec-title reveal">第1期エントリー</h2>
+      <h2 class="sec-title reveal">第2期プレエントリー</h2>
       <div class="gold-bar reveal" style="margin-left:auto;margin-right:auto;"></div>
 
       <ul class="entry-points reveal d1" style="margin-top:36px;">
-        <li><span class="entry-dot"></span>第1期コミュニティメンバーを募集しています</li>
+        <li><span class="entry-dot"></span>第2期(29卒)コミュニティメンバーのプレエントリーを受付中です</li>
         <li><span class="entry-dot"></span>対象：京都大学在籍の学部生・大学院生</li>
-        <li><span class="entry-dot"></span>コミュニティメンバー（約30名）：全プログラム無料</li>
-        <li><span class="entry-dot"></span>応募人数により選考を実施する場合があります（詳細は追ってご案内）</li>
+        <li><span class="entry-dot"></span>募集の詳細は決まり次第ご案内します</li>
       </ul>
 
       <div class="reveal d2">
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLScHdunslIK5TMP11pci0gpuZgCHWwYmjOUGLBNA9Rruz3OCcQ/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="entry-gform-btn">
-          第1期エントリーする &nbsp;→
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfCMzjKfjsd0VFrG2qsn_RJdNcM30i_sxbV01YNesvC60LrMA/viewform" target="_blank" rel="noopener noreferrer" class="entry-gform-btn">
+          第2期(29卒)プレエントリーする &nbsp;→
         </a>
       </div>
 
       <p class="reveal d3" style="margin-top:32px;font-size:13px;color:var(--silver);line-height:1.85;font-weight:300;max-width:540px;margin-left:auto;margin-right:auto;letter-spacing:.02em;">
-        ※ 募集人数に達し次第、エントリー受付を終了する場合があります。<br>
-        参加をご検討の方は、お早めのエントリーをお願いいたします。
+        ※ 第1期(28卒)の追加エントリーは締め切りました。<br>
+        たくさんのご応募ありがとうございました。
       </p>
     </div>
   </div>
