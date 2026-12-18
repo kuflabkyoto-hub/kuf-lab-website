@@ -666,6 +666,58 @@ section + section { border-top: 1px solid var(--border-dim); }
 /* ════════════════════════════════════════
    Q&A
 ════════════════════════════════════════ */
+/* ════════════════════════════════════════
+   EVENT (説明会)
+════════════════════════════════════════ */
+#event { background: linear-gradient(175deg, var(--navy) 0%, var(--navy-mid) 100%); }
+.session-card {
+  max-width: 720px;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.015);
+  padding: 48px 40px 52px;
+  text-align: center;
+}
+.session-badge {
+  display: inline-block;
+  font-family: var(--font-m);
+  font-size: 10px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--border);
+  padding: 7px 18px 6px;
+  margin-bottom: 30px;
+}
+.session-badge-sep { color: var(--gold-dim); margin: 0 10px; }
+.session-dates {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 26px;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+}
+.session-date {
+  font-family: var(--font-d);
+  font-variant-numeric: lining-nums;
+  font-feature-settings: 'lnum' 1;
+  color: var(--cream);
+  white-space: nowrap;
+}
+.session-date-num { font-size: 44px; font-weight: 500; letter-spacing: .02em; }
+.session-date-day { font-family: var(--font-b); font-size: 13px; color: var(--silver); margin: 0 2px 0 4px; }
+.session-date-time { font-size: 20px; font-weight: 400; color: var(--gold-bright); margin-left: 6px; }
+.session-date-or { font-family: var(--font-d); font-style: italic; font-size: 15px; color: var(--muted); }
+.session-desc {
+  font-size: 14px;
+  color: var(--silver);
+  line-height: 2;
+  font-weight: 300;
+  max-width: 520px;
+  margin: 0 auto 34px;
+}
+
 #qa { background: linear-gradient(175deg, var(--navy) 0%, var(--navy-mid) 100%); }
 
 .qa-layout {
@@ -1023,6 +1075,9 @@ footer {
 
   /* Entry */
   .entry-points li { font-size: 13.5px; }
+  .session-card { padding: 40px 24px 44px; }
+  .session-date-num { font-size: 34px; }
+  .session-date-time { font-size: 17px; }
   .entry-gform-btn { padding: 16px 36px; font-size: 11px; }
 
   /* Footer */
@@ -1078,6 +1133,9 @@ footer {
   .entry-points { gap: 12px; margin-bottom: 40px; }
   .entry-points li { font-size: 13px; }
   .entry-gform-btn { padding: 14px 28px; font-size: 10px; letter-spacing: .18em; width: 100%; justify-content: center; }
+  .session-card { padding: 36px 16px 40px; }
+  .session-dates { flex-direction: column; align-items: center; gap: 8px; }
+  .session-date-or { display: none; }
 
   /* Footer */
   .footer-wrap { padding: 0 16px; }
@@ -1103,6 +1161,7 @@ footer {
       <li><a href="#service">SERVICE</a></li>
       <li><a href="#mentor">MENTOR</a></li>
       <li><a href="#sponsor">SPONSOR</a></li>
+      <li><a href="#event">EVENT</a></li>
       <li><a href="#qa">Q&amp;A</a></li>
       <li><a href="#entry" class="entry-link">ENTRY</a></li>
     </ul>
@@ -1118,6 +1177,7 @@ footer {
   <a href="#service" onclick="closeMob()">SERVICE</a>
   <a href="#mentor"  onclick="closeMob()">MENTOR</a>
   <a href="#sponsor" onclick="closeMob()">SPONSOR</a>
+  <a href="#event"   onclick="closeMob()">EVENT</a>
   <a href="#qa"      onclick="closeMob()">Q&amp;A</a>
   <a href="#entry"   onclick="closeMob()">ENTRY</a>
 </div>
@@ -1345,6 +1405,32 @@ footer {
 </section>
 
 
+<!-- ══════════════ EVENT ══════════════ -->
+<section id="event">
+  <div class="wrap">
+    <span class="sec-label reveal">Event</span>
+    <h2 class="sec-title reveal">説明会のご案内</h2>
+    <div class="gold-bar reveal"></div>
+
+    <div class="session-card reveal">
+      <span class="session-badge">第1弾<span class="session-badge-sep">|</span>29卒対象</span>
+      <div class="session-dates">
+        <div class="session-date">
+          <span class="session-date-num">1/5</span><span class="session-date-day">(火)</span><span class="session-date-time">12:00–13:00</span>
+        </div>
+        <div class="session-date-or">or</div>
+        <div class="session-date">
+          <span class="session-date-num">1/7</span><span class="session-date-day">(木)</span><span class="session-date-time">12:00–13:00</span>
+        </div>
+      </div>
+      <p class="session-desc">
+        投資銀行という業界の概要と、KUF Lab. がどのような団体で、どのような活動を行っているかをお話しします。ご都合の良い日程でご参加ください。
+      </p>
+      <a href="https://forms.gle/DrmeoN2U8WUxrJus9" target="_blank" rel="noopener noreferrer" class="entry-gform-btn">参加申し込みをする &nbsp;→</a>
+    </div>
+  </div>
+</section>
+
 <!-- ══════════════ Q&A ══════════════ -->
 <section id="qa">
   <div class="wrap">
@@ -1523,6 +1609,7 @@ footer {
         <a href="#service">SERVICE</a>
         <a href="#mentor">MENTOR</a>
         <a href="#sponsor">SPONSOR</a>
+        <a href="#event">EVENT</a>
         <a href="#qa">Q&amp;A</a>
         <a href="#entry">ENTRY</a>
       </nav>
